@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.tmp
+*.docx
+*.docm
+*.pdf
+*.json
+*.log

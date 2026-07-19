@@ -1,0 +1,4 @@
+interface:
+  display_name: "央国企文稿写作评审"
+  short_description: "自动识别央国企文稿场景，辅助起草、系统评审并生成原稿批注"
+  default_prompt: "使用 $central-soe-writing-review 判断文稿场景，审校原稿并生成带批注的 DOCX。"
